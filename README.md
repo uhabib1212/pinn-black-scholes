@@ -19,7 +19,23 @@ python pinn_black_scholes.py
 
 The script generates collocation points, trains the PINN, compares to the analytical formula, and saves plots + model weights.
 
-## Output
+## Sample Results
+
+After training (2,500 epochs on CPU):
+
+| Metric | Value |
+|--------|-------|
+| Mean Absolute Error | ~1.07 |
+| Max Absolute Error | ~10.65 |
+
+![Results](data/results.png)
+
+*Left: Training loss. Middle: Call price at t=0 (PINN vs analytical). Right: Absolute error heatmap.*
+
+## Output Files
 - `data/results.png` — loss curve, price comparison, error heatmap
 - `models/pinn_bs.pth` — trained model
-- Console metrics (mean/max absolute error)
+- `data/loss_history.npy` — loss values
+
+## Notes
+Suitable as a portfolio project for quantitative analyst / model risk roles. Easily extensible to American options, local volatility, or inverse problems (calibrating volatility from market prices).
