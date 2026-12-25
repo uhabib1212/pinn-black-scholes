@@ -28,9 +28,10 @@ After training (2,500 epochs on CPU):
 | Mean Absolute Error | ~1.07 |
 | Max Absolute Error | ~10.65 |
 
-![Results](data/results.png)
-
-*Left: Training loss. Middle: Call price at t=0 (PINN vs analytical). Right: Absolute error heatmap.*
+Running the script produces `data/results.png` with three panels:
+- Training loss curve
+- Call price at t=0 (PINN vs analytical Black-Scholes)
+- Absolute error heatmap
 
 ## Output Files
 - `data/results.png` — loss curve, price comparison, error heatmap
